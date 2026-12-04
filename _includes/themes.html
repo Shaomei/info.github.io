@@ -1,0 +1,21 @@
+<section id="research" class="band">
+  <div class="wrap section">
+    <div class="sec-h">
+      <h2>Research themes</h2>
+      <p class="sec-sub">Pick a theme to filter the publications below.</p>
+    </div>
+    <ol class="themes">
+      {%- for t in site.data.themes %}
+      {%- assign n = site.data.publications | where: "theme", t.id | size %}
+      <li class="theme">
+        <span class="theme-n">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
+        <div>
+          <h3>{{ t.name }}</h3>
+          <p>{{ t.desc }}</p>
+        </div>
+        <a class="theme-count" href="#publications" data-filter="{{ t.id }}">{{ n }} papers →</a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

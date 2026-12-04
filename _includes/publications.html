@@ -1,0 +1,44 @@
+{%- assign total = site.data.publications | size -%}
+{%- capture strong_me %}<strong>{{ site.me }}</strong>{% endcapture -%}
+<section id="publications" class="wrap section">
+  <div class="sec-h">
+    <h2>Publications <span class="count">({{ total }})</span></h2>
+    <a class="mono-link" href="{{ site.scholar_url }}">Google Scholar ↗</a>
+  </div>
+
+  <div class="chips" role="group" aria-label="Filter publications by theme">
+    <button type="button" class="chip on" aria-pressed="true" data-filter="all">All ({{ total }})</button>
+    {%- for t in site.data.themes %}
+    {%- assign n = site.data.publications | where: "theme", t.id | size %}
+    <button type="button" class="chip" aria-pressed="false" data-filter="{{ t.id }}" data-label="{{ t.short }}">{{ t.short }} ({{ n }})</button>
+    {%- endfor %}
+  </div>
+  <p class="hint" aria-live="polite"><span class="award-dot">★</span> marks award-winning papers. <span id="pub-status">Showing all {{ total }}.</span></p>
+
+  <div class="pub-list">
+  {%- assign by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+  {%- for group in by_year %}
+    {%- for p in group.items %}
+    {%- assign theme = site.data.themes | where: "id", p.theme | first %}
+    <article class="pub" data-theme="{{ p.theme }}" data-year="{{ group.name }}">
+      <div class="pub-year{% unless forloop.first %} repeat{% endunless %}">{{ group.name }}</div>
+      <div>
+        <a class="pub-title" href="{% include file-url.html url=p.url %}">{{ p.title }}</a>
+        {%- if p.award %}<span class="badge badge-award">★ {{ p.award }}</span>{% endif %}
+        <div class="authors">{{ p.authors | replace: site.me, strong_me }}</div>
+        <div class="venue">{{ p.venue }}{% if p.venue_full %} · {{ p.venue_full }}{% endif %}</div>
+        <div class="row-links">
+          {%- for l in p.links %}
+          {%- assign link_url = l[1] %}
+          <a class="btn" href="{% include file-url.html url=link_url %}">{{ l[0] }}</a>
+          {%- endfor %}
+          <button type="button" class="btn bib-btn" aria-haspopup="dialog">BibTeX</button>
+          {%- if theme %}<span class="tag">{{ theme.short }}</span>{% endif %}
+        </div>
+      </div>
+      <script type="application/json" class="pub-json">{{ p | jsonify }}</script>
+    </article>
+    {%- endfor %}
+  {%- endfor %}
+  </div>
+</section>

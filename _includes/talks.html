@@ -1,0 +1,40 @@
+{%- assign talks = site.data.talks | sort: "date" | reverse -%}
+{%- assign total = talks | size -%}
+{%- assign limit = site.talks_initial | default: 10 -%}
+<section id="talks" class="wrap section">
+  <div class="sec-h">
+    <h2>Talks &amp; presentations <span class="count">({{ total }})</span></h2>
+    <p class="sec-sub">Keynotes, invited talks, panels, lectures, and podcasts.</p>
+  </div>
+
+  <div class="talk talk-head" aria-hidden="true">
+    <span>Title</span><span>Event · Place</span><span>Type</span><span>Date</span>
+  </div>
+  <ul class="talk-list" id="talk-list">
+    {%- for k in talks %}
+    <li class="talk{% if forloop.index > limit %} extra{% endif %}">
+      <div>
+        <span class="talk-title">{{ k.title }}</span>
+        {%- if k.language %}<span class="badge badge-lang">{{ k.language }}</span>{% endif %}
+        {%- if k.links %}
+        <span class="talk-links">
+          {%- for l in k.links %}
+          {%- assign link_url = l[1] %}
+          <a class="btn btn-sm" href="{% include file-url.html url=link_url %}">{{ l[0] }}</a>
+          {%- endfor %}
+        </span>
+        {%- endif %}
+      </div>
+      <div class="talk-event">{{ k.event }}{% if k.place %} · {{ k.place }}{% endif %}</div>
+      <div class="talk-type">{{ k.type }}</div>
+      <div class="talk-date"><time datetime="{{ k.date | date: '%Y-%m-%d' }}">{{ k.date | date: "%b %-d, %Y" }}</time></div>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- if total > limit %}
+  <div class="more">
+    <button type="button" class="toggle" id="talk-toggle" aria-expanded="false" aria-controls="talk-list"
+      data-more="Show all {{ total }} talks" data-less="Show fewer">Show all {{ total }} talks</button>
+  </div>
+  {%- endif %}
+</section>

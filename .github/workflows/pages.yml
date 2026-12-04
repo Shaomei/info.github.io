@@ -1,0 +1,60 @@
+# Builds the site with the Ruby version in .ruby-version and the gem
+# versions in Gemfile.lock, then publishes it to GitHub Pages.
+# Runs on every push to `main`, and can be started by hand from the
+# Actions tab ("Run workflow").
+#
+# One-time setup: repo Settings → Pages → Build and deployment →
+# Source: "GitHub Actions".
+
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Only one deployment at a time; don't cancel one that's already running.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Ruby (version from .ruby-version)
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true   # runs `bundle install` using Gemfile.lock, and caches gems
+          cache-version: 0      # bump this number to force a fresh gem download
+
+      - name: Set up Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build with Jekyll
+        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        env:
+          JEKYLL_ENV: production
+
+      - name: Upload the built site
+        uses: actions/upload-pages-artifact@v5
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

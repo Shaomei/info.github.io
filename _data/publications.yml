@@ -1,0 +1,419 @@
+# ─────────────────────────────────────────────────────────────
+#  PUBLICATIONS — one entry per paper. Order doesn't matter:
+#  the site sorts by year (newest first).
+#
+#  Copy this template to add a paper (delete lines you don't need):
+#
+#  - title: "Paper title"
+#    authors: "First Author, Shaomei Wu, Third Author"
+#    venue: "CHI 2027"                         # short name, shown first
+#    venue_full: "ACM Conference on Human Factors in Computing Systems"
+#    year: 2027
+#    theme: speech                             # an id from themes.yml
+#    award: "Best Paper"                       # optional
+#    url: "https://doi.org/..."                # where the title links to
+#    doi: "10.1145/..."                        # optional, used for BibTeX
+#    bibtype: inproceedings                    # optional: article for journals
+#    links:                                    # buttons; file names = /pdfs/
+#      DOI: "https://doi.org/..."
+#      Preprint: "my_preprint.pdf"
+#      Slides: "my_slides.pdf"
+#    bibtex: |                                 # optional: paste from Scholar
+#      @inproceedings{...}
+#
+#  If `bibtex` is left out, the BibTeX button builds one from the fields.
+# ─────────────────────────────────────────────────────────────
+
+# ── 2026 ─────────────────────────────────────────────────────
+- title: "The Effect of Self-Disclosure on Perceived Competency of People Who Stutter in Online Job Interviews: A Cross-Cultural Study"
+  authors: "Yingting Chen, Christopher Constantino, Chi-Lan Yang, Mizuki Aoki, Shaomei Wu"
+  venue: "ASSETS ’26"
+  venue_full: "Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility"
+  year: 2026
+  theme: speech
+  url: "https://doi.org/10.1145/3797867.3828982"
+  doi: "10.1145/3797867.3828982"
+  links:
+    DOI: "https://doi.org/10.1145/3797867.3828982"
+    Preprint: "ASSETS26_self_disclosure.pdf"
+    Slides: "self_disclosure_assets26.pdf"
+
+- title: "Designing Beyond Fluency: Imagining Speech Technology through Speculative Design with People Who Stutter"
+  authors: "Peiyao Liu, Jingjin Li, Rebecca Lietz, Shaomei Wu, Norman Makoto Su"
+  venue: "ASSETS ’26"
+  venue_full: "Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility"
+  year: 2026
+  theme: speech
+  award: "Honorable Mention"
+  url: "https://doi.org/10.1145/3797867.3828991"
+  doi: "10.1145/3797867.3828991"
+  links:
+    DOI: "https://doi.org/10.1145/3797867.3828991"
+    Preprint: "ASSETS26_speculative_design.pdf"
+
+- title: "Making Room for Speech Diversity: A 50 Year Retrospective of Speech Science and Technology through a Neurodivergent Lens"
+  authors: "Rebecca Lietz, Jingjin Li, Peiyao Liu, Jennifer Chien, Norman Makoto Su, Shaomei Wu"
+  venue: "Interspeech 2026"
+  venue_full: "Proceedings of Interspeech 2026"
+  year: 2026
+  theme: ai
+  url: "https://www.isca-archive.org/interspeech_2026/lietz26_interspeech.html"
+  links:
+    Preprint: "Interspeech_2026_Scope_Review.pdf"
+    Slides: "interspeech26_slides.pdf"
+
+- title: "Cripping AI: Reimagining AI Through Lived Disability Experiences"
+  authors: "Xinru Tang, Ting-an Lin, Jingjin Li, Shaomei Wu"
+  venue: "FAccT ’26"
+  venue_full: "Proceedings of the ACM Conference on Fairness, Accountability, and Transparency"
+  year: 2026
+  theme: ai
+  url: "https://dl.acm.org/doi/10.1145/3805689.3806744"
+  doi: "10.1145/3805689.3806744"
+  links:
+    DOI: "https://dl.acm.org/doi/10.1145/3805689.3806744"
+    Preprint: "FAccT26_cripping_AI.pdf"
+
+- title: "Disability-First AI Dataset Annotation: Co-designing Stuttered Speech Annotation Guidelines with People Who Stutter"
+  authors: "Xinru Tang, Jingjin Li, Shaomei Wu"
+  venue: "CHI 2026"
+  venue_full: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems"
+  year: 2026
+  theme: data
+  url: "https://dl.acm.org/doi/10.1145/3772318.3790405"
+  doi: "10.1145/3772318.3790405"
+  links:
+    DOI: "https://dl.acm.org/doi/10.1145/3772318.3790405"
+    PDF: "chi26-stuttering-annotation.pdf"
+
+- title: "Speech AI for All: Challenging Deficit-based Approaches to Speech Science and Technology"
+  authors: "Robin Netzorg, Juliana Francis, Brooklyn Shepard, Kimi Wenzel, Norman Makoto Su, Anna Leschanowsky, Abraham Glasser, Bowon Lee, Christine Murad, Cosmin Munteanu, Jay Cunningham, Shaomei Wu"
+  venue: "Interspeech 2026"
+  venue_full: "Special Session Proposal"
+  year: 2026
+  theme: ai
+  url: "speechai4all_interspeech26.pdf"
+  links:
+    Preprint: "speechai4all_interspeech26.pdf"
+    Website: "https://sites.google.com/aimpower.org/speechai4all-at-interspeech/home"
+
+- title: "Speech AI for All: The What, How, and Who of Measurement"
+  authors: "Kimi Wenzel, Alisha Pradhan, Maria Teleki, Tobias M Weinberg, Robin Netzorg, Allyssa Hillary Zisk, Anna Seo Gyeong Choi, Jingjin Li, Raja Kushalnagar, Colin Lea, Abraham Glasser, Christian Vogler, Ly Xīnzhèn M. Zhǎngsūn, Nan Bernstein Ratner, Allison Koenecke, Karen Nakamura, Shaomei Wu"
+  venue: "CHI 2026"
+  venue_full: "Workshop Proposal"
+  year: 2026
+  theme: ai
+  url: "https://chi2026.acm.org/workshops/accepted/#w53-speech-ai-for-all-the-what-how-and-who-of-measurement"
+  links:
+    Preprint: "speechai4all_chi26.pdf"
+    Website: "https://sites.google.com/andrew.cmu.edu/speechai4all/home"
+
+# ── 2025 ─────────────────────────────────────────────────────
+- title: "ACM TechBrief: Automated Speech Recognition"
+  authors: "Allison Koenecke, Niranjan Sivakumar, Jingjin Li, Shaomei Wu"
+  venue: "ACM TechBriefs"
+  venue_full: "Issue 15, Winter 2025"
+  year: 2025
+  theme: ai
+  bibtype: article
+  url: "https://dl.acm.org/doi/full/10.1145/3779316"
+  doi: "10.1145/3779316"
+  links:
+    DOI: "https://dl.acm.org/doi/full/10.1145/3779316"
+
+- title: "Govern With, Not For: Understanding the Stuttering Community’s Preferences and Goals for Speech AI Data Governance in the US and China"
+  authors: "Jingjin Li, Peiyao Liu, Rebecca Lietz, Ningjing Tang, Norman Makoto Su, Shaomei Wu"
+  venue: "AIES ’25"
+  venue_full: "Proceedings of the Eighth AAAI/ACM Conference on Artificial Intelligence, Ethics, and Society"
+  year: 2025
+  theme: data
+  award: "Best Paper"
+  url: "https://ojs.aaai.org/index.php/AIES/article/view/36654"
+  links:
+    Paper: "https://ojs.aaai.org/index.php/AIES/article/view/36654"
+    Preprint: "AIES25_governance.pdf"
+    Slides: "aies2025_governance_slides.pdf"
+
+- title: "J-j-j-just Stutter: Benchmarking Whisper’s Performance Disparities on Different Stuttering Patterns"
+  authors: "Charan Sridhar, Shaomei Wu"
+  venue: "Interspeech 2025"
+  venue_full: "Proceedings of Interspeech 2025, pp. 3753–3757"
+  year: 2025
+  theme: ai
+  url: "https://www.isca-archive.org/interspeech_2025/sridhar25_interspeech.html"
+  doi: "10.21437/Interspeech.2025-2700"
+  links:
+    Preprint: "Interspeech_SEP28K_Whisper_benchmarking_final.pdf"
+    Video: "https://youtu.be/brqg5J7FBWM"
+
+- title: "Lost in Translation: Benchmarking Commercial Machine Translation Models for Dyslexic-Style Text"
+  authors: "Gregory Price, Shaomei Wu"
+  venue: "Findings of ACL 2025"
+  venue_full: "Findings of the Association for Computational Linguistics: ACL 2025, pp. 13771–13782"
+  year: 2025
+  theme: ai
+  url: "https://aclanthology.org/2025.findings-acl.708/"
+  links:
+    Paper: "https://aclanthology.org/2025.findings-acl.708/"
+    Preprint: "NLPDisparity_ACL2025_final.pdf"
+
+- title: "Our Collective Voices: The Social and Technical Values of a Grassroots Chinese Stuttered Speech Dataset"
+  authors: "Jingjin Li, Qisheng Li, Rong Gong, Lezhi Wang, Shaomei Wu"
+  venue: "FAccT ’25"
+  venue_full: "Proceedings of the ACM Conference on Fairness, Accountability, and Transparency, pp. 2768–2783"
+  year: 2025
+  theme: data
+  url: "https://dl.acm.org/doi/10.1145/3715275.3732179"
+  doi: "10.1145/3715275.3732179"
+  links:
+    DOI: "https://dl.acm.org/doi/10.1145/3715275.3732179"
+    Preprint: "FAccT25_Our_collective_voices_preprint.pdf"
+
+- title: "Speech AI for All: Promoting Accessibility, Fairness, Inclusivity, and Equity"
+  authors: "Shaomei Wu, Kimi V. Wenzel, Jingjin Li, Qisheng Li, Alisha Pradhan, Raja Kushalnagar, Colin Lea, Allison Koenecke, Christian Vogler, Mark Hasegawa-Johnson, Norman Makoto Su, Nan Bernstein Ratner"
+  venue: "CHI EA ’25"
+  venue_full: "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (Workshop)"
+  year: 2025
+  theme: ai
+  url: "https://dl.acm.org/doi/10.1145/3706599.3706746"
+  doi: "10.1145/3706599.3706746"
+  links:
+    PDF: "CHI25_Speech_AI_workshop.pdf"
+    Website: "https://sites.google.com/aimpower.org/speech-ai-workshop/home"
+
+# ── 2024 ─────────────────────────────────────────────────────
+- title: "AS-70: A Mandarin Stuttered Speech Dataset for Automatic Speech Recognition and Stuttering Event Detection"
+  authors: "Rong Gong, Hongfei Xue, Lezhi Wang, Xin Xu, Qisheng Li, Lei Xie, Hui Bu, Shaomei Wu, Jiaming Zhou, Yong Qin, Binbin Zhang, Jun Du, Jia Bin, Ming Li"
+  venue: "Interspeech 2024"
+  venue_full: "Proceedings of Interspeech 2024"
+  year: 2024
+  theme: data
+  url: "https://www.isca-archive.org/interspeech_2024/gong24_interspeech.html"
+  links:
+    arXiv: "http://arxiv.org/abs/2406.07256"
+
+- title: "“I Want to Publicize My Stutter”: Community-led Collection and Curation of Chinese Stuttered Speech Data"
+  authors: "Qisheng Li, Shaomei Wu"
+  venue: "CSCW 2024"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction"
+  year: 2024
+  theme: data
+  bibtype: article
+  url: "https://dl.acm.org/doi/10.1145/3687014"
+  doi: "10.1145/3687014"
+  links:
+    DOI: "https://dl.acm.org/doi/10.1145/3687014"
+    Preprint: "CSCW_stuttered_speech_preprint.pdf"
+
+- title: "Re-envisioning Remote Meetings: Co-designing Inclusive and Empowering Videoconferencing with People Who Stutter"
+  authors: "Jingjin Li, Shaomei Wu, Gilly Leshed"
+  venue: "DIS 2024"
+  venue_full: "Proceedings of the ACM Designing Interactive Systems Conference"
+  year: 2024
+  theme: speech
+  award: "Honorable Mention"
+  url: "https://dl.acm.org/doi/10.1145/3643834.3661533"
+  doi: "10.1145/3643834.3661533"
+  links:
+    Preprint: "DIS24-InclusiveVC-Preprint.pdf"
+    Press: "https://news.cornell.edu/stories/2024/07/redesigning-videoconferencing-and-people-who-stutter"
+
+- title: "Towards Fair and Inclusive Speech Recognition for Stuttering: Community-led Chinese Stuttered Speech Dataset Creation and Benchmarking"
+  authors: "Qisheng Li, Shaomei Wu"
+  venue: "CHI EA ’24"
+  venue_full: "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems"
+  year: 2024
+  theme: data
+  url: "https://dl.acm.org/doi/10.1145/3613905.3650950"
+  doi: "10.1145/3613905.3650950"
+  links:
+    PDF: "CHI24-stuttered-speech-dataset.pdf"
+
+- title: "Finding My Voice over Zoom: An Autoethnography of Videoconferencing Experience for a Person Who Stutters"
+  authors: "Shaomei Wu, Jingjin Li, Gilly Leshed"
+  venue: "CHI 2024"
+  venue_full: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems"
+  year: 2024
+  theme: speech
+  url: "https://dl.acm.org/doi/full/10.1145/3613904.3642746"
+  doi: "10.1145/3613904.3642746"
+  links:
+    PDF: "autoethnography-chi24-final.pdf"
+    Slides: "chi2024_autoethnography_slides.pdf"
+    Video: "https://youtu.be/A3AF4JSj4QE"
+
+# ── 2023 ─────────────────────────────────────────────────────
+- title: "Inclusive and Fair Automatic Speech Recognition with People Who Stutter"
+  authors: "Shaomei Wu, Y. Scott Yaruss, Rong Gong, Ann Marie Ryan, Hope Gerlach-Houck, Caryn Herring, Nihar R. Mahapatra"
+  venue: "FAccT 2023"
+  venue_full: "Conference Tutorial Proposal"
+  year: 2023
+  theme: ai
+  url: "FAccT23_tutorial_submission.pdf"
+  links:
+    PDF: "FAccT23_tutorial_submission.pdf"
+
+- title: "“The World is Designed for Fluent People”: Benefits and Challenges of Videoconferencing Technologies for People Who Stutter"
+  authors: "Shaomei Wu"
+  venue: "CHI 2023"
+  venue_full: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems"
+  year: 2023
+  theme: speech
+  url: "https://dl.acm.org/doi/abs/10.1145/3544548.3580788"
+  doi: "10.1145/3544548.3580788"
+  links:
+    Preprint: "Stuttering_VC_preprint.pdf"
+    Video: "https://youtu.be/TFmdxGvEliE"
+    Slides: "https://aimpowerorg.files.wordpress.com/2023/04/chi-2023-stuttering-and-vc.pdf"
+
+- title: "Mapping Language Literacy At Scale: A Case Study on Facebook"
+  authors: "Yu-Ru Lin, Shaomei Wu, Winter Mason"
+  venue: "EPJ Data Science"
+  venue_full: "Volume 12, Article 13"
+  year: 2023
+  theme: social
+  bibtype: article
+  url: "https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-023-00388-4"
+  doi: "10.1140/epjds/s13688-023-00388-4"
+  links:
+    Open Access: "https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-023-00388-4"
+    PDF: "https://epjdatascience.springeropen.com/counter/pdf/10.1140/epjds/s13688-023-00388-4.pdf"
+
+# ── 2019 and earlier ─────────────────────────────────────────
+- title: "Design and Evaluation of a Social Media Writing Support Tool for People with Dyslexia"
+  authors: "Shaomei Wu, Lindsay Reynolds, Xian Li, Francisco Guzmán"
+  venue: "CHI 2019"
+  venue_full: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems"
+  year: 2019
+  theme: access
+  url: "https://research.fb.com/publications/design-and-evaluation-of-a-social-media-writing-support-tool-for-people-with-dyslexia/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2019/02/Design-and-Evaluation-of-a-Social-Media-Writing-Support-Tool-for-People-with-Dyslexia.pdf"
+
+- title: "Addressing the Accessibility of Social Media"
+  authors: "Cole Gleason, Patrick Carrington, Lydia B. Chilton, Benjamin M. Gorman, Hernisa Kacorri, Andrés Monroy-Hernández, Meredith Ringel Morris, Garreth W. Tigwell, Shaomei Wu"
+  venue: "CSCW 2019"
+  venue_full: "Extended Abstracts (Workshop)"
+  year: 2019
+  theme: access
+  url: "https://dl.acm.org/doi/10.1145/3311957.3359439"
+  doi: "10.1145/3311957.3359439"
+  links:
+    PDF: "cscw2019_workshop_gleason.pdf"
+
+- title: "“I’m Never Happy with What I Write”: Challenges and Strategies of People with Dyslexia on Social Media"
+  authors: "Lindsay Reynolds, Shaomei Wu"
+  venue: "ICWSM 2018"
+  venue_full: "Proceedings of the 12th International AAAI Conference on Web and Social Media"
+  year: 2018
+  theme: access
+  award: "Best Paper Runner-up"
+  url: "https://research.fb.com/publications/im-never-happy-with-what-i-write-challenges-and-strategies-of-people-with-dyslexia-on-social-media/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2018/04/im-never-happy-with-what-i-write-challenges-and-strategies-of-people-with-dyslexia-on-social-media.pdf"
+
+- title: "The Effect of Computer-Generated Descriptions on Photo-Sharing Experiences of People with Visual Impairments"
+  authors: "Yuhang Zhao, Shaomei Wu, Lindsay Reynolds, Shiri Azenkot"
+  venue: "CSCW 2018"
+  venue_full: "Proceedings of the 21st ACM Conference on Computer-Supported Cooperative Work & Social Computing"
+  year: 2018
+  theme: access
+  url: "https://research.fb.com/publications/exploring-the-effect-of-computer-generated-descriptions-on-the-photo-sharing-experience-of-people-with-visual-impairments/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2018/01/aatcomposer_cscw_cameraready_final_large-1.pdf"
+    Blog: "https://research.fb.com/blog/2018/11/using-ai-to-help-people-with-visual-impairments-share-images-on-facebook/"
+
+- title: "A Face Recognition Application for People with Visual Impairments: Understanding Use Beyond the Lab"
+  authors: "Yuhang Zhao, Shaomei Wu, Lindsay Reynolds, Shiri Azenkot"
+  venue: "CHI 2018"
+  venue_full: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems"
+  year: 2018
+  theme: access
+  url: "https://research.fb.com/publications/a-face-recognition-application-for-people-with-visual-impairments-understanding-use-beyond-the-lab/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2018/01/accessibilitybot_chi2018_camera_ready_20180109.pdf"
+    Blog: "https://research.fb.com/blog/2018/04/designing-a-face-recognition-application-for-people-with-visual-impairments/"
+
+- title: "Automatic Alt-text: Computer-generated Image Descriptions for Blind Users on a Social Network Service"
+  authors: "Shaomei Wu, Jeffrey Wieland, Omid Farivar, Julie Schiller"
+  venue: "CSCW 2017"
+  venue_full: "Proceedings of the 20th ACM Conference on Computer-Supported Cooperative Work & Social Computing"
+  year: 2017
+  theme: access
+  url: "https://research.fb.com/publications/automatic-alt-text-computer-generated-image-descriptions-for-blind-users-on-a-social-network-service/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2017/02/aat_cscw2017_camera_ready_20161031-2.pdf"
+    Blog: "https://tech.fb.com/using-artificial-intelligence-to-help-blind-people-see-facebook/"
+
+- title: "How Blind People Interact with Visual Content on Social Networking Services"
+  authors: "Violeta Voykinska, Shiri Azenkot, Shaomei Wu, Gilly Leshed"
+  venue: "CSCW 2016"
+  venue_full: "Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work & Social Computing"
+  year: 2016
+  theme: access
+  url: "https://research.fb.com/publications/how-blind-people-interact-with-visual-content-on-social-networking-services/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2016/11/how_blind_people_interact_with_visual_content_on_social_networking_services.pdf"
+    Blog: "https://research.fb.com/blog/2016/04/how-blind-people-interact-with-visual-content-on-social-networking-sites/"
+
+- title: "The Lifecycles of Apps in a Social Ecosystem"
+  authors: "Isabel Kloumann, Lada Adamic, Jon Kleinberg, Shaomei Wu"
+  venue: "WWW 2015"
+  venue_full: "Proceedings of the 24th International World Wide Web Conference"
+  year: 2015
+  theme: social
+  url: "https://research.fb.com/publications/the-lifecycles-of-apps-in-a-social-ecosystem/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2016/11/the_lifecycles_of_apps_in_a_social_ecosystem.pdf"
+
+- title: "Visually Impaired Users on an Online Social Network"
+  authors: "Shaomei Wu, Lada Adamic"
+  venue: "CHI 2014"
+  venue_full: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems"
+  year: 2014
+  theme: access
+  url: "https://research.fb.com/publications/visually-impaired-users-on-an-online-social-network/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2016/11/visually-impaired-users-on-an-online-social-network.pdf"
+
+- title: "Arrival and Departure Dynamics in Social Networks"
+  authors: "Shaomei Wu, Atish Das Sarma, Alex Fabrikant, Silvio Lattanzi, Andrew Tomkins"
+  venue: "WSDM 2013"
+  venue_full: "Proceedings of the 6th ACM International Conference on Web Search and Data Mining"
+  year: 2013
+  theme: social
+  url: "https://research.fb.com/publications/arrival-and-departure-dynamics-in-social-networks/"
+  links:
+    PDF: "https://research.fb.com/wp-content/uploads/2016/11/arrival-and-departure-dynamics-in-social-networks.pdf"
+
+- title: "Does Bad News Go Away Faster?"
+  authors: "Shaomei Wu, Chenhao Tan, Jon Kleinberg, Michael Macy"
+  venue: "ICWSM 2011"
+  venue_full: "Proceedings of the 5th International AAAI Conference on Weblogs and Social Media"
+  year: 2011
+  theme: social
+  url: "https://www.cs.cornell.edu/home/kleinber/icwsm11-longevity.pdf"
+  links:
+    PDF: "https://www.cs.cornell.edu/home/kleinber/icwsm11-longevity.pdf"
+
+- title: "Who Says What to Whom on Twitter"
+  authors: "Shaomei Wu, Jake M. Hofman, Winter A. Mason, Duncan J. Watts"
+  venue: "WWW 2011"
+  venue_full: "Proceedings of the 20th International World Wide Web Conference"
+  year: 2011
+  theme: social
+  url: "https://dl.acm.org/doi/10.1145/1963405.1963504"
+  doi: "10.1145/1963405.1963504"
+  links:
+    DOI: "https://dl.acm.org/doi/10.1145/1963405.1963504"
+    PDF: "http://www.cs.cornell.edu/~sw475/publications/wu_www2011.pdf"
+
+- title: "Mining Collective Local Knowledge from Google MyMaps"
+  authors: "Shaomei Wu, Shenwei Liu, Dan Cosley, Michael Macy"
+  venue: "WWW 2011"
+  venue_full: "Proceedings of the 20th International World Wide Web Conference"
+  year: 2011
+  theme: social
+  url: "https://www.cs.cornell.edu/~danco/research/papers/wu-mining-mymaps-www2011.pdf"
+  links:
+    PDF: "https://www.cs.cornell.edu/~danco/research/papers/wu-mining-mymaps-www2011.pdf"

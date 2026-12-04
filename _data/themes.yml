@@ -1,0 +1,41 @@
+# Research themes — shown as a numbered list, and as filter chips above
+# the publications. Each paper's `theme:` must match one of these ids.
+#   id:    short code used in publications.yml (no spaces)
+#   name:  full name shown in the themes list
+#   short: shorter label used on the filter chips
+#   desc:  one or two sentences
+
+- id: speech
+  name: Speech diversity & communication technology
+  short: Speech & communication
+  desc: >-
+    How people who stutter experience videoconferencing, job interviews and
+    voice interfaces, and co-designing tools that don’t demand fluency.
+
+- id: data
+  name: Community-led speech data & governance
+  short: Data & governance
+  desc: >-
+    Grassroots stuttered-speech datasets, disability-first annotation, and who
+    gets to decide how speech data is collected and used.
+
+- id: ai
+  name: AI fairness through lived disability experience
+  short: AI & disability
+  desc: >-
+    Benchmarking and critiquing speech and language AI, and reimagining it from
+    disabled people’s perspectives.
+
+- id: access
+  name: Accessible social platforms
+  short: Social media accessibility
+  desc: >-
+    Automatic alt-text, writing support for people with dyslexia, and how blind
+    users engage with visual content on Facebook and Instagram.
+
+- id: social
+  name: Computational social science
+  short: Computational social science
+  desc: >-
+    Earlier work on information diffusion, network growth and collective
+    behavior at scale, from my Ph.D. at Cornell onward.

@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────
+#  Site settings — edit these freely.
+#  (After changing this file, restart `jekyll serve` to see changes locally;
+#   GitHub Pages picks it up automatically.)
+# ─────────────────────────────────────────────────────────────
+
+title: Shaomei Wu
+description: >-
+  Shaomei Wu studies, designs, and builds technologies with marginalized
+  communities to dismantle barriers and maximize public interests.
+url: "https://www.shaomei.info"
+
+# Header / hero
+eyebrow: "Founder & CEO, AImpower.org"
+headline: "Technology for, with, and by marginalized communities."
+
+# Leave `photo` empty to hide the portrait. Put the image in /images/.
+photo: /images/shaomei.png            # e.g. /images/shaomei.jpg
+photo_alt: "Portrait of Shaomei Wu"
+
+# Links used in the header, hero buttons and footer
+cv_url: /pdfs/Shaomei_Wu_CV_June_2026.pdf
+scholar_url: https://scholar.google.com/citations?user=Y0xVWqYAAAAJ
+org_url: https://aimpower.org
+linkedin_url: https://www.linkedin.com/in/shaomei/
+email_user: shaomei
+email_domain: aimpower.org
+
+# Where relative file names in publications/talks/press `links:` point to
+files_dir: /pdfs/
+
+# How many talks to show before the "Show all" button
+talks_initial: 10
+
+# Name to bold in author lists
+me: Shaomei Wu
+
+# ─── Jekyll internals (no need to touch) ─────────────────────
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .github
+  - .ruby-version

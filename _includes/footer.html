@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="{{ site.org_url }}">AImpower.org</a>
+      {%- if site.linkedin_url %}<a href="{{ site.linkedin_url }}">LinkedIn</a>{% endif %}
+      <a href="{{ site.scholar_url }}">Google Scholar</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>

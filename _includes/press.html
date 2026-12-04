@@ -1,0 +1,28 @@
+{%- assign items = site.data.press | sort: "date" | reverse -%}
+<section id="press" class="band band-top">
+  <div class="wrap section">
+    <div class="sec-h">
+      <h2>Press <span class="count">({{ items | size }})</span></h2>
+      <p class="sec-sub">Coverage of my work and of AImpower.org.</p>
+    </div>
+    <div class="pub-list">
+      {%- assign last_year = "" %}
+      {%- for n in items %}
+      {%- assign y = n.date | date: "%Y" %}
+      <article class="pub">
+        <div class="pub-year{% if y == last_year %} repeat{% endif %}">{{ y }}</div>
+        <div>
+          <a class="pub-title" href="{{ n.url }}">{{ n.title }}</a>
+          {%- if n.language %}<span class="badge badge-lang">{{ n.language }}</span>{% endif %}
+          <div class="venue">{{ n.outlet }} · <time class="mono" datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %-d, %Y" }}</time></div>
+          <div class="row-links">
+            <a class="btn" href="{{ n.url }}">Read ↗</a>
+            {%- if n.kind %}<span class="tag">{{ n.kind }}</span>{% endif %}
+          </div>
+        </div>
+      </article>
+      {%- assign last_year = y %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>

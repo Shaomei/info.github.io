@@ -1,0 +1,66 @@
+{%- assign short_words = site.data.bio.short | number_of_words -%}
+{%- assign long_words = site.data.bio.long | number_of_words -%}
+<section id="contact" class="wrap section">
+  <div class="sec-h">
+    <h2>Contact &amp; bio</h2>
+    <p class="sec-sub">For collaborations, speaking invitations, and press.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Get in touch</h3>
+      <dl class="contact-list">
+        {%- if site.email_user and site.email_domain %}
+        <div>
+          <dt>Email</dt>
+          <dd>
+            <span class="mono">{{ site.email_user }} [at] {{ site.email_domain }}</span>
+            <button type="button" class="btn" id="copy-email"
+              data-u="{{ site.email_user }}" data-d="{{ site.email_domain }}">Copy email</button>
+          </dd>
+        </div>
+        {%- endif %}
+        {%- if site.linkedin_url %}
+        <div>
+          <dt>LinkedIn</dt>
+          <dd><a href="{{ site.linkedin_url }}">{{ site.linkedin_url | remove: "https://www." | remove: "https://" | remove_last: "/" }}</a></dd>
+        </div>
+        {%- endif %}
+        <div>
+          <dt>Organization</dt>
+          <dd><a href="{{ site.org_url }}">AImpower.org</a></dd>
+        </div>
+        <div>
+          <dt>Scholar</dt>
+          <dd><a href="{{ site.scholar_url }}">Google Scholar profile</a></dd>
+        </div>
+        <div>
+          <dt>CV</dt>
+          <dd><a href="{% include file-url.html url=site.cv_url %}">Download CV (PDF)</a></dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="contact-card">
+      <h3>Bio</h3>
+      <p class="sec-sub bio-sub">Ready to paste into a program, introduction, or article.</p>
+      <div class="tabs" role="tablist" aria-label="Bio length">
+        <button type="button" role="tab" class="tab" id="tab-short" aria-controls="bio-short" aria-selected="true">Short · {{ short_words }} words</button>
+        <button type="button" role="tab" class="tab" id="tab-long" aria-controls="bio-long" aria-selected="false" tabindex="-1">Long · {{ long_words }} words</button>
+      </div>
+      <div role="tabpanel" id="bio-short" aria-labelledby="tab-short" class="bio-panel">
+        <p class="bio-text">{{ site.data.bio.short }}</p>
+      </div>
+      <div role="tabpanel" id="bio-long" aria-labelledby="tab-long" class="bio-panel" hidden>
+        <p class="bio-text">{{ site.data.bio.long }}</p>
+      </div>
+      <div class="bio-actions">
+        <button type="button" class="pill pill-solid" id="copy-bio">Copy bio</button>
+        {%- if site.photo != "" %}
+        <a class="pill" href="{{ site.photo | relative_url }}" download>Download headshot</a>
+        {%- endif %}
+        <span id="bio-msg" role="status"></span>
+      </div>
+    </div>
+  </div>
+</section>

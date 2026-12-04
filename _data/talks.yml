@@ -1,0 +1,361 @@
+# ─────────────────────────────────────────────────────────────
+#  TALKS — one entry per talk. Order doesn't matter: the site
+#  sorts by date (newest first) and shows the first 10 until
+#  "Show all" is clicked.
+#
+#  Copy this template to add a talk (delete lines you don't need):
+#
+#  - title: "Talk title"
+#    event: "Conference, host or course"
+#    place: "City, Country"            # or "Online"
+#    type: "Invited talk"              # Keynote, Plenary, Panel, Guest lecture,
+#                                      # Conference talk, Workshop, Podcast, ...
+#    date: 2027-01-31                  # YYYY-MM-DD
+#    language: Chinese                 # optional, shows a small badge
+#    links:                            # buttons; file names = /pdfs/
+#      Slides: "my_slides.pdf"
+#      Video: "https://youtu.be/..."
+# ─────────────────────────────────────────────────────────────
+
+- title: "Make Every Voice Heard: From Meta to Tech Nonprofit"
+  event: "Silicon Valley Tsinghua Alumni Association"
+  place: "Online"
+  type: "Invited talk"
+  date: 2026-11-19
+  links:
+    Flyer: "Tsinghua_alumni_flyer.png"
+    Slides: "AImpower-overview.pdf"
+
+- title: "Finding Power in the Margin: From Silicon Valley to Community Technology"
+  event: "Social Dynamics Lab, Cornell University"
+  place: "Online"
+  type: "Invited talk"
+  date: 2026-11-19
+  links:
+    Slides: "Cornell_SDL_presentation.pdf"
+
+- title: "The Effect of Self-Disclosure on Perceived Competency of People Who Stutter in Online Job Interviews: A Cross-Cultural Study"
+  event: "ASSETS ’26"
+  place: "Vila Nova de Gaia, Portugal"
+  type: "Conference talk"
+  date: 2026-10-28
+  links:
+    Paper: "https://doi.org/10.1145/3797867.3828982"
+    Slides: "self_disclosure_assets26.pdf"
+
+- title: "Navigating AI Interview with a Stutter"
+  event: "50 Million Voices"
+  place: "Online"
+  type: "Invited talk"
+  date: 2026-10-14
+  links:
+    Slides: "50mv_ai_interview.pdf"
+
+- title: "California Disability Community Town Hall"
+  event: "Disability & Philanthropy Forum"
+  place: "Los Angeles"
+  type: "Panel"
+  date: 2026-10-08
+  links:
+    Event: "https://disabilityphilanthropy.org/events/town-hall/los-angeles/"
+
+- title: "Advancing Inclusive AI: Rethinking How We Collect and Use Disability Data"
+  event: "M-Enabling Summit 2026"
+  place: "Arlington, VA"
+  type: "Panel"
+  date: 2026-10-06
+
+- title: "AI: Friend or Foe?"
+  event: "STAMMAFEST ’26"
+  place: "Northampton, UK"
+  type: "Plenary"
+  date: 2026-08-22
+  links:
+    Event: "https://stammafest.org/programme"
+
+- title: "Stuttering and Disability Summit"
+  event: "SXSW"
+  place: "Austin, TX"
+  type: "Invited talk"
+  date: 2026-03-17
+
+- title: "Amplifying Marginalized Voices in Technology: for, with, and by People Who Stutter"
+  event: "START ACCESS, American Association of People with Disabilities"
+  type: "Invited talk"
+  date: 2026-03-16
+  links:
+    Event: "https://www.aapd.com/start-access/"
+
+- title: "Design for Speech Accessibility"
+  event: "Stanford CS 377Q / ME 214: Designing for Accessibility"
+  type: "Guest lecture"
+  date: 2026-02-26
+  links:
+    Slides: "https://www.canva.com/design/DAHCYKremtM/YOFWh3fXwFOTbW7gMweeUw/view"
+
+- title: "Make Our Voices Heard: Co-creating Communication Technologies for, with, and by People Who Stutter"
+  event: "University of Tsukuba"
+  place: "Japan"
+  type: "Invited talk"
+  date: 2025-11-18
+
+- title: "Govern With, Not For: Understanding the Stuttering Community’s Preferences and Goals for Speech AI Data Governance in the US and China"
+  event: "AIES ’25"
+  type: "Conference talk"
+  date: 2025-10-21
+  links:
+    Slides: "aies2025_governance_slides.pdf"
+
+- title: "Accessible Futures: Shaping Policy for Disability, Technology, and AI"
+  event: "Cornell Tech Accessibility Summit"
+  place: "New York"
+  type: "Panel"
+  date: 2025-10-09
+
+- title: "Finding Power in Shared Vulnerability: From Silicon Valley to Community Technology"
+  event: "Cornell Tech Accessibility Summit"
+  place: "New York"
+  type: "Invited talk"
+  date: 2025-10-09
+
+- title: "脸书这么大一厂，也养不起个无障碍优化项目吗？"
+  event: "两岸无障碍, Episode 145"
+  type: "Podcast"
+  date: 2025-09-08
+  language: Chinese
+  links:
+    Listen: "https://podcasts.apple.com/tw/podcast/%E4%B8%A4%E5%B2%B8%E6%97%A0%E9%9A%9C%E7%A2%8D/id1540270057?i=1000725534088"
+
+- title: "口吃也是一种残障吗？一名前脸书无障碍官员的身份管理与认同之路 (Is Stuttering a Disability? One ex-Facebook Accessibility Researcher’s Journey on Disability Identity)"
+  event: "两岸无障碍, Episode 144"
+  type: "Podcast"
+  date: 2025-08-16
+  language: Chinese
+  links:
+    Listen: "https://podcasts.apple.com/tw/podcast/%E4%B8%A4%E5%B2%B8%E6%97%A0%E9%9A%9C%E7%A2%8D/id1540270057?i=1000722260636"
+
+- title: "Fair and Inclusive Speech AI: for People Who Stutter, with People Who Stutter, by People Who Stutter"
+  event: "National Taiwan University"
+  place: "Taipei"
+  type: "Invited talk"
+  date: 2025-08-06
+  links:
+    Slides: "https://www.canva.com/design/DAGvGbitCzA/PQkCVEQVRg78rRBjXCMgnw/view"
+
+- title: "无障碍需求很小众吗？它可以跟每个人都有关系 (Is Accessibility Just a Niche? It Is Relevant to Everyone)"
+  event: "果壳时间 Guokr Time"
+  type: "Podcast"
+  date: 2025-06-12
+  language: Chinese
+  links:
+    Listen: "https://podcasts.apple.com/cn/podcast/%E6%97%A0%E9%9A%9C%E7%A2%8D%E9%9C%80%E6%B1%82%E5%BE%88%E5%B0%8F%E4%BC%97%E5%90%97-%E5%AE%83%E5%8F%AF%E4%BB%A5%E8%B7%9F%E6%AF%8F%E4%B8%AA%E4%BA%BA%E9%83%BD%E6%9C%89%E5%85%B3%E7%B3%BB/id1745853892?i=1000712658977"
+
+- title: "Fair and Inclusive Speech AI: for People Who Stutter, with People Who Stutter, by People Who Stutter"
+  event: "中文构音障碍线上研讨会"
+  place: "Online"
+  type: "Invited talk"
+  date: 2025-06-05
+  language: Chinese
+
+- title: "Speech AI for All: Promoting Accessibility, Fairness, Inclusivity, and Equity"
+  event: "CHI 2025 Workshop"
+  place: "Yokohama"
+  type: "Opening speech"
+  date: 2025-04-18
+  links:
+    Slides: "chi2025_speech_ai_for_all_slides.pdf"
+
+- title: "AI Risks and Biases for People with Disabilities"
+  event: "Stanford CS 377Q: Designing for Accessibility"
+  type: "Guest lecture"
+  date: 2025-02-27
+  links:
+    Slides: "https://www.canva.com/design/DAGgKH6ucDE/pZGnFa4eS3259quYKiZLXA/view"
+
+- title: "Fair and Inclusive Speech AI for Stuttering"
+  event: "University of Ottawa DTO 5310: Ethics for Design, AI and Robotics"
+  type: "Guest lecture"
+  date: 2024-10-24
+  links:
+    Slides: "https://www.canva.com/design/DAGUcAjHwCk/SJhiUWvm-zrQGP6gpnYd-w/view"
+
+- title: "Towards Fair and Inclusive Speech Recognition for Stuttering: Community-led Chinese Stuttered Speech Dataset Creation and Benchmarking"
+  event: "Workshop on Human-Centered ML, Apple"
+  place: "Cupertino"
+  type: "Lightning talk"
+  date: 2024-08-08
+  links:
+    Slides: "https://mycanvaaimpower.my.canva.site/hcml-workshop-lighting-talk"
+    Video: "https://www.canva.com/design/DAGMABGVroU/hn56IYATdWcZxr0aqH7eOg/view"
+
+- title: "AI的陰暗面：繁榮背後的殘障人士困境 (The Dark Side of AI: The Struggle of Disabled People Behind the Boom)"
+  event: "牛油果烤麵包 Avocado Toast, #129"
+  type: "Podcast"
+  date: 2024-06-23
+  language: Chinese
+  links:
+    Listen: "https://avocadotoast.typlog.io/episodes/aidisability"
+
+- title: "AI and People with Disabilities"
+  event: "Stanford CS 377Q / ME 214: Designing for Accessibility"
+  type: "Guest lecture"
+  date: 2024-05-23
+  links:
+    Slides: "shaomei_stanford_lecture.pdf"
+
+- title: "Finding My Voice over Zoom: An Autoethnography of Videoconferencing Experience for a Person Who Stutters"
+  event: "CHI ’24"
+  place: "Honolulu"
+  type: "Conference talk"
+  date: 2024-05-14
+  links:
+    Video: "https://youtu.be/A3AF4JSj4QE"
+    Slides: "chi2024_autoethnography_slides.pdf"
+
+- title: "Blocked by the System: How Current Voice AI Silences People Who Stutter"
+  event: "AAAS Annual Meeting"
+  place: "Denver"
+  type: "Panel"
+  date: 2024-02-16
+  links:
+    Abstract: "https://aaas.confex.com/aaas/2024/meetingapp.cgi/Paper/32042"
+    Slides: "https://aimpower.org/wp-content/uploads/2024/02/AAAS-Shaomei.pdf"
+
+- title: "The Value and Value System of AI"
+  event: "奇途无障碍: Employment for Women with Disabilities in the AI Era"
+  type: "Invited talk"
+  date: 2024-01-28
+  links:
+    Slides: "https://www.canva.com/design/DAF7HKRPQxU/Yn55FCyuoG0aMQ2qeyDtKg/view"
+    Summary: "https://mp.weixin.qq.com/s/uUn5gMrZGl2i5XK1sBY0pg"
+
+- title: "Stuttering community can create their own technological future"
+  event: "Multiverse: Disability, Technology, and Co-created Futures (Tsinghua Science Museum & MIT Museum)"
+  type: "Exhibition"
+  date: 2023-12-02
+  links:
+    Link: "https://www.disability-tech.net/en/hiddenfigures2"
+
+- title: "International Stuttering Awareness Day"
+  event: "口吃说 StammerTalk"
+  type: "Keynote"
+  date: 2023-10-21
+
+- title: "Claim Your Virtual Presence"
+  event: "National Stuttering Association Annual Conference"
+  type: "Workshop"
+  date: 2023-07-06
+  links:
+    Summary: "https://aimpower.org/2023/07/25/stuttering-and-video-conferencing-strategies-and-best-practices/"
+    Handout: "https://aimpowerorg.files.wordpress.com/2023/07/videoconferencing_and_stuttering_best_practices.pdf"
+
+- title: "人工智能数据标注行业扫描 (AI Data Annotation Industry)"
+  event: "奇途无障碍: Digital Economy & Employment for Women with Disabilities, Vol. 05"
+  type: "Invited talk"
+  date: 2023-05-06
+  language: Chinese
+  links:
+    Summary: "https://mp.weixin.qq.com/s/bFYwzcj-gwtoswyZBgfrdA"
+
+- title: "“The World is Designed for Fluent People”: Benefits and Challenges of Videoconferencing Technologies for People Who Stutter"
+  event: "CHI ’23"
+  place: "Hamburg"
+  type: "Conference talk"
+  date: 2023-04-26
+  links:
+    Video: "https://youtu.be/TFmdxGvEliE"
+    Slides: "https://aimpowerorg.files.wordpress.com/2023/04/chi-2023-stuttering-and-vc.pdf"
+
+- title: "Sociotechnical Challenges in Voice-Activated AI"
+  event: "Michigan State University, Voice-Activated AI for Stuttered Speech Symposium"
+  type: "Panel"
+  date: 2023-04-14
+  links:
+    Event: "https://stutteringlab.msu.edu/HeardAI/"
+
+- title: "Designing Empowering Technologies for and with Marginalized Communities"
+  event: "UC Santa Cruz, Computational Media Seminar"
+  type: "Seminar"
+  date: 2023-03-20
+  links:
+    Slides: "Shaomei_UCSC_CM_seminar_deck.pdf"
+
+- title: "AI and the Systematic Marginalization of People with Disabilities"
+  event: "University of Ottawa: Ethics for Artificial Intelligence"
+  type: "Guest lecture"
+  date: 2023-03-08
+  links:
+    Video: "https://youtu.be/Uv0RIMA9xSo"
+    Slides: "AI_and_the_marginalization_of_PwD.pdf"
+
+- title: "Break the Invisible Wall: Challenges and Opportunities for People Who Stutter to Participate in In-person and Virtual Conferences"
+  event: "Virtual Chair, Organizer Seminar Series"
+  type: "Seminar"
+  date: 2023-01-24
+  links:
+    Video: "https://youtu.be/mJNQkXNImXU"
+    Slides: "https://www.canva.com/design/DAFYQhWgVPQ/U59jxPTsj6_TR-3lHLGIVQ/view"
+
+- title: "AI and Accessibility (2 parts)"
+  event: "扩博智聊 Clobotics podcast"
+  type: "Podcast"
+  date: 2023-01-19
+  language: Chinese
+  links:
+    Part 1: "https://podcasts.apple.com/us/podcast/%E6%89%A9%E5%8D%9A%E6%99%BA%E8%81%8A-%E6%9C%89ai%E5%91%B3%E9%81%93%E7%9A%84%E8%AE%BF%E8%B0%88%E8%8A%82%E7%9B%AE/id1635907477?i=1000595553902"
+    Part 2: "https://podcasts.apple.com/us/podcast/%E6%89%A9%E5%8D%9A%E6%99%BA%E8%81%8A-%E6%9C%89ai%E5%91%B3%E9%81%93%E7%9A%84%E8%AE%BF%E8%B0%88%E8%8A%82%E7%9B%AE/id1635907477?i=1000596825100"
+    Text: "https://mp.weixin.qq.com/s/LIlc0H7H62IBdTWthN20ww"
+
+- title: "Natural Language Processing for Media Accessibility"
+  event: "W3C WAI Artificial Intelligence and Accessibility Research Symposium"
+  type: "Panel"
+  date: 2023-01-10
+  links:
+    Event: "https://www.w3.org/WAI/about/projects/wai-coop/symposium2/#panel-2-natural-language-processing-for-media-accessibility"
+
+- title: "Finding Power From Shared Vulnerability"
+  event: "San José State University"
+  type: "Invited talk"
+  date: 2022-12-02
+  links:
+    Poster: "sjsu_poster.pdf"
+
+- title: "AI and the Empowerment of People with Disabilities"
+  event: "SheTek Women’s Tech Conference"
+  type: "Invited talk"
+  date: 2022-11-03
+  links:
+    Slides: "shetek_deck.pdf"
+
+- title: "Acceptance and Empowerment as a Person Who Stutters"
+  event: "International Stuttering Awareness Day Chinese Community Conference"
+  type: "Invited talk"
+  date: 2022-10-22
+  language: Chinese
+  links:
+    Event: "https://mp.weixin.qq.com/s/VsP0hTNt4cF_1D62G9bB1A"
+
+- title: "From Silicon Valley Scientist to Founder of a Nonprofit Organization"
+  event: "口吃说 StammerTalk"
+  type: "Interview"
+  date: 2022-10-11
+  language: Chinese
+  links:
+    Recording: "https://mp.weixin.qq.com/s/iOs2A-e_w3lacASZRilQ9A"
+
+- title: "The Myth of Collectivism vs Individualism"
+  event: "City Lit X522: Advancing your Practice"
+  place: "London"
+  type: "Guest lecture"
+  date: 2022-07-15
+  links:
+    Slides: "citylit_workshop_slides.pdf"
+
+- title: "Women in STEM"
+  event: "故事FM"
+  type: "Podcast"
+  date: 2022-07-13
+  language: Chinese
+  links:
+    Listen: "https://podcasts.apple.com/us/podcast/%E6%95%85%E4%BA%8B-fm/id1256399960?i=1000569771301"
+

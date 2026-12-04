@@ -1,0 +1,82 @@
+# ─────────────────────────────────────────────────────────────
+#  PRESS — one entry per article. Order doesn't matter: the site
+#  sorts by date (newest first) and groups by year.
+#
+#  Copy this template to add an item:
+#
+#  - title: "Headline"
+#    outlet: "Publication name"
+#    date: 2027-01-31                  # YYYY-MM-DD
+#    kind: "News"                      # News, Feature, Interview, ...
+#    language: Chinese                 # optional, shows a small badge
+#    url: "https://..."
+# ─────────────────────────────────────────────────────────────
+
+- title: "Navigating AI Interviews with a Stutter: Insights from Our Global Event"
+  outlet: "50 Million Voices"
+  date: 2026-11-16
+  kind: "Event recap"
+  url: "https://www.50millionvoices.org/ai-interviews-stutter/"
+
+- title: "科技烏托邦，可以給視障者「一雙眼睛」嗎？(Can technology give visually impaired people new ways of seeing?)"
+  outlet: "端傳媒 The Initium"
+  date: 2026-09-15
+  kind: "Feature"
+  language: Chinese
+  url: "https://campaign.theinitium.com/20260915-mainland-can-technology-give-visually-impaired-people-new-ways-of-seeing/"
+
+- title: "AI Tools for People Who Stutter: The Use of Personalized Voice Technology"
+  outlet: "National Stuttering Association"
+  date: 2026-02-17
+  kind: "Feature"
+  url: "https://www.linkedin.com/pulse/ai-tools-people-who-stutter-use-personalized-w3p5e"
+
+- title: "Company seeks stammering samples to train AI"
+  outlet: "STAMMA"
+  date: 2025-07-07
+  kind: "News"
+  url: "https://stamma.org/news/company-seeks-stammering-samples-train-ai"
+
+- title: "Project partnering with AImpower.org to recruit people who stutter"
+  outlet: "Speech Accessibility Project, University of Illinois Urbana-Champaign"
+  date: 2025-07-03
+  kind: "News"
+  url: "https://speechaccessibilityproject.beckman.illinois.edu/article/2025/07/03/project-partnering-with-aimpower.org-to-recruit-people-who-stutter"
+
+- title: "Disability inclusion in AI can benefit everyone. It’s time we prioritize it."
+  outlet: "Patrick J. McGovern Foundation"
+  date: 2025-03-19
+  kind: "Feature"
+  url: "https://medium.com/patrick-j-mcgovern-foundation/disability-inclusion-in-ai-can-benefit-everyone-its-time-we-prioritize-it-f33c61c2b633"
+
+- title: "Workshop aims to create speech AI for all"
+  outlet: "UC Santa Cruz News"
+  date: 2025-03-17
+  kind: "News"
+  url: "https://news.ucsc.edu/2025/04/workshop-aims-to-create-speech-ai-for-all/"
+
+- title: "我有口口口口口口口吃，请你不要打断 (I Stutter, Please Do Not Interrupt Me)"
+  outlet: "果壳 Guokr, via 36Kr"
+  date: 2025-02-18
+  kind: "Feature"
+  language: Chinese
+  url: "https://36kr.com/p/3171843570958729"
+
+- title: "Redesigning videoconferencing for, and by, people who stutter"
+  outlet: "Cornell Chronicle"
+  date: 2024-07-09
+  kind: "News"
+  url: "https://news.cornell.edu/stories/2024/07/redesigning-videoconferencing-and-people-who-stutter"
+
+- title: "Using Artificial Intelligence to Help Blind People ‘See’ Facebook"
+  outlet: "Facebook Newsroom"
+  date: 2016-04-04
+  kind: "Announcement"
+  url: "https://about.fb.com/news/2016/04/using-artificial-intelligence-to-help-blind-people-see-facebook/"
+
+- title: "Facebook’s AI Can Caption Photos for the Blind on Its Own"
+  outlet: "WIRED"
+  date: 2015-10-27
+  kind: "News"
+  url: "https://www.wired.com/2015/10/facebook-artificial-intelligence-describes-photo-captions-for-blind-people/"
+

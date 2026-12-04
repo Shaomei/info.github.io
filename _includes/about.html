@@ -1,0 +1,18 @@
+<section id="about" class="wrap about">
+  <p class="eyebrow">{{ site.eyebrow }}</p>
+  <h1>{{ site.headline }}</h1>
+  <div class="hero">
+    <div class="hero-text">
+      <div class="prose">{{ content }}</div>
+      <div class="hero-actions">
+        <a class="pill pill-solid" href="{{ site.org_url }}">AImpower.org</a>
+        <a class="pill" href="{{ site.scholar_url }}">Google Scholar</a>
+        <a class="pill" href="{% include file-url.html url=site.cv_url %}">CV</a>
+        <a class="pill" href="#contact">Contact &amp; bio</a>
+      </div>
+    </div>
+    {%- if site.photo != "" %}
+    <img class="portrait" src="{{ site.photo | relative_url }}" alt="{{ site.photo_alt }}" width="240" height="300">
+    {%- endif %}
+  </div>
+</section>

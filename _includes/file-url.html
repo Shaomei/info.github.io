@@ -1,0 +1,15 @@
+{%- comment -%}
+  Turns a link value into a URL:
+    - full URLs (https://…) pass through unchanged
+    - paths starting with "/" (e.g. /pdfs/cv.pdf) are used as-is
+    - bare file names (e.g. slides.pdf) point into site.files_dir (/pdfs/)
+  Usage: {% include file-url.html url=some.value %}
+{%- endcomment -%}
+{%- assign first_char = include.url | slice: 0 -%}
+{%- if include.url contains '://' -%}
+{{ include.url }}
+{%- elsif first_char == '/' -%}
+{{ include.url | relative_url }}
+{%- else -%}
+{{ site.files_dir | append: include.url | relative_url }}
+{%- endif -%}

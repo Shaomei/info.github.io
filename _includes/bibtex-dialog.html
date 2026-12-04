@@ -1,0 +1,17 @@
+<dialog id="bib-dialog" aria-labelledby="bib-h">
+  <div class="dialog-body">
+    <div class="dialog-head">
+      <div>
+        <h2 id="bib-h">Cite this paper</h2>
+        <p id="bib-title"></p>
+      </div>
+      <button type="button" class="toggle" id="bib-close">Close</button>
+    </div>
+    <label for="bib-text" class="label">BibTeX</label>
+    <textarea id="bib-text" rows="10" readonly></textarea>
+    <div class="dialog-actions">
+      <button type="button" class="pill pill-solid" id="bib-copy">Copy BibTeX</button>
+      <span id="bib-msg" role="status"></span>
+    </div>
+  </div>
+</dialog>

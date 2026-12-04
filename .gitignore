@@ -1,0 +1,7 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+# Gemfile.lock is intentionally NOT ignored: it pins the exact versions.
