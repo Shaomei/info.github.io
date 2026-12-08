@@ -71,7 +71,7 @@ The site is built the same way on your computer and on GitHub:
 Nothing changes until you decide to upgrade. To upgrade later:
 edit `.ruby-version` → `bundle update` → preview locally → commit and push.
 
-## Preview on your computer
+## Preview locally
 
 One-time setup on a Mac (uses `rbenv`, which reads `.ruby-version` automatically):
 
